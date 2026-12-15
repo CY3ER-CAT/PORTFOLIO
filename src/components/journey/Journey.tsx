@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
-import { Award, BookOpen, Flag, FolderGit2, GraduationCap, Trophy, ExternalLink } from "lucide-react";
+import { Award, BookOpen, Flag, FolderGit2, GraduationCap, Trophy, Medal, ExternalLink } from "lucide-react";
 import { journey } from "@/data/journey";
 import type { JourneyKind } from "@/types";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -17,6 +17,7 @@ const KIND: Record<JourneyKind, { icon: typeof Award; color: string; label: stri
   project: { icon: FolderGit2, color: "#22e6ff", label: "Projects" },
   milestone: { icon: Flag, color: "#ff2bd6", label: "Milestone" },
   hackathon: { icon: Trophy, color: "#ff3b5c", label: "Hackathon" },
+  activity: { icon: Medal, color: "#ffb547", label: "Activity" },
   learning: { icon: BookOpen, color: "#6fa8ff", label: "Learning" },
 };
 

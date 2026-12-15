@@ -99,7 +99,7 @@ export function Projects() {
           kicker="Archive // Builds"
           title="Projects that"
           accent="defend & decide."
-          description="Security platforms and AI systems built end to end. Every repository link is verified; nothing here is a mock-up, and projects without public source say so."
+          description="Security tools, on-device AI and web apps built end to end. Every repository link is real and every number comes from the project's own README."
         />
 
         <div className="mb-10 flex flex-wrap items-center justify-between gap-4">

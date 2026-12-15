@@ -109,12 +109,12 @@ export function About() {
                     <dd className="mt-1 font-display text-2xl text-cyan">{publicRepos}</dd>
                   </div>
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-widest text-faint">MCA CGPA</dt>
-                    <dd className="mt-1 font-display text-2xl text-purple">7.8</dd>
+                    <dt className="font-mono text-[10px] uppercase tracking-widest text-faint">B.E. CGPA</dt>
+                    <dd className="mt-1 font-display text-2xl text-purple">7.59</dd>
                   </div>
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-widest text-faint">B.E. CGPA</dt>
-                    <dd className="mt-1 font-display text-2xl text-magenta">7.5</dd>
+                    <dt className="font-mono text-[10px] uppercase tracking-widest text-faint">HSC score</dt>
+                    <dd className="mt-1 font-display text-2xl text-magenta">89%</dd>
                   </div>
                 </dl>
                 <p className="mt-5 flex items-start gap-2 rounded border border-ok/30 bg-ok/5 p-3 text-sm text-ink">

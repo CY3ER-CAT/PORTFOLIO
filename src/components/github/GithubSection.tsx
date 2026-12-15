@@ -102,13 +102,13 @@ export async function GithubSection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={siteConfig.github.contributionGraph}
-                alt="Contribution graph committed by Njbalamani to their GitHub profile repository"
+                alt="Contribution snake generated from the CY3ER-CAT GitHub contribution graph"
                 className="h-auto w-full"
                 loading="lazy"
-                width={749}
-                height={195}
+                width={880}
+                height={192}
               />
-              <figcaption className="mt-2 font-mono text-[10px] uppercase tracking-widest text-faint">Source: github.com/Njbalamani/Njbalamani · contribution-graph.svg</figcaption>
+              <figcaption className="mt-2 font-mono text-[10px] uppercase tracking-widest text-faint">Source: github.com/CY3ER-CAT/CY3ER-CAT · output/snake-dark.svg</figcaption>
             </figure>
           </div>
         </div>

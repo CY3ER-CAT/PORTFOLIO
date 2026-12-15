@@ -37,7 +37,7 @@ function GlobeFallback() {
 
 export function CyberSection() {
   const { tier, reducedMotion } = use3D();
-  const securityProjects = projects.filter((p) => p.status === "public" && p.category !== "AI Apps").slice(0, 6);
+  const securityProjects = projects.filter((p) => p.status === "public" && p.category === "Security Tools").slice(0, 6);
 
   return (
     <section id="cybersecurity" aria-labelledby="cyber-title" className="section overflow-hidden">
@@ -113,10 +113,10 @@ export function CyberSection() {
           <div className="glass hud p-6">
             <h3 className="label-mono mb-4">{"// Learning journey"}</h3>
             <ol className="space-y-4 text-sm">
-              <li className="border-l-2 border-ok/60 pl-4"><p className="font-semibold">Foundations</p><p className="text-muted">Networking, Linux and secure programming in Python, Java, C and C++.</p></li>
-              <li className="border-l-2 border-cyan/60 pl-4"><p className="font-semibold">Web application security</p><p className="text-muted">OWASP Top 10 practices applied across every Django platform.</p></li>
+              <li className="border-l-2 border-ok/60 pl-4"><p className="font-semibold">Foundations</p><p className="text-muted">Networking, Linux and programming in Python, Java, C and Bash.</p></li>
+              <li className="border-l-2 border-cyan/60 pl-4"><p className="font-semibold">Web application security</p><p className="text-muted">Secure authentication, CSRF, rate limiting and strict CSP — built and tested in the Secure Login System.</p></li>
               <li className="border-l-2 border-purple/60 pl-4"><p className="font-semibold">Offensive toolkit</p><p className="text-muted">{profile.securityToolkit.join(" · ")}</p></li>
-              <li className="border-l-2 border-alert/60 pl-4"><p className="font-semibold">Next: Certified Ethical Hacker (CEH)</p><p className="text-muted">EC-Council certification — in progress.</p></li>
+              <li className="border-l-2 border-alert/60 pl-4"><p className="font-semibold">Next: Certified Ethical Hacker (CEH)</p><p className="text-muted">Coursework completed alongside Incident Response &amp; Digital Forensics — EC-Council exam in progress.</p></li>
             </ol>
           </div>
         </div>

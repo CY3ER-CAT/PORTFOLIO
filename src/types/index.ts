@@ -8,15 +8,10 @@ export type SocialLink = {
 };
 
 export type ProjectCategory =
-  | "AI Security"
-  | "Threat Detection"
-  | "Privacy"
-  | "SecOps"
-  | "OT / ICS"
-  | "FinTech"
-  | "Forensics"
-  | "Identity"
-  | "AI Apps";
+  | "Security Tools"
+  | "AI & ML"
+  | "Web Apps"
+  | "Creative";
 
 export type ProjectStatus =
   /** Public GitHub repository verified to exist. */
@@ -88,7 +83,8 @@ export type JourneyKind =
   | "project"
   | "milestone"
   | "hackathon"
-  | "learning";
+  | "learning"
+  | "activity";
 
 export type JourneyEntry = {
   id: string;

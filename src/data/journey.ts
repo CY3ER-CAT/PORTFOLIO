@@ -1,86 +1,118 @@
 import type { JourneyEntry } from "@/types";
 
 /**
- * Timeline entries, newest first. Every item comes from the owner's GitHub
- * profile README or from repository metadata. `period` is omitted where no
- * date is publicly stated — add real dates here, never estimates.
- *
- * Hackathons: none are publicly documented yet. Add entries like:
- * { id: "hack-xyz", kind: "hackathon", title: "…", org: "…", period: "Mar 2026",
- *   description: "…", link: "https://…" }
+ * Timeline entries, newest first. Education, courses and activities come from
+ * the owner's previous portfolio data (CY3ER-CAT_PORTFOLIO, taken from their CV);
+ * project dates come from public GitHub history. Add real dates only, never estimates.
  */
 export const journey: JourneyEntry[] = [
   {
-    id: "security-suite",
+    id: "cybercat-ai",
     kind: "project",
-    title: "Defensive security platform series",
-    period: "Nov 2026",
+    title: "CyberCat AI & NEXTRADE AI",
+    period: "Dec 2026",
+    status: "in-progress",
     description:
-      "Published a series of Django-based security platforms covering code review, insider threats, phishing, privacy leaks, SecOps automation, ICS monitoring, fraud, browser extensions, deepfake forensics and identity risk.",
-    details: [
-      "CodeGuardian v1.0.0 and SentinelFlow v1.1.0 release snapshots — 23 Nov 2026",
-      "PhishShield and ZeroTrace — 23 Nov 2026",
-      "DeepFake Sentinel — 25 Nov 2026",
-      "AutoSecOps, GridShield, FraudLens, BrowserSentinel, IdentityForge — 26 Nov 2026",
-    ],
-    link: "https://github.com/Njbalamani",
+      "Building a local desktop AI assistant with approval controls and an audit log, alongside a multi-agent trading research lab that only ever uses simulated money.",
+    link: "https://github.com/CY3ER-CAT/cybercat-ai",
   },
   {
-    id: "trace-x",
-    kind: "milestone",
-    title: "TRACE-X — Cyber Investigation Assistant",
-    period: "Nov 2026",
+    id: "security-tools",
+    kind: "project",
+    title: "Security tooling series",
+    period: "Oct – Nov 2026",
     description:
-      "Built a 10,000+ line cyber investigation platform that detects nine attack patterns and reconstructs evidence-linked attack timelines.",
-    details: ["Validated with 50+ automated tests", "SHA-256 evidence fingerprinting and hash-chain ledger"],
-    link: "https://github.com/Njbalamani/TRACE-X",
+      "Published a set of defensive security projects: a hardened login system with TOTP 2FA, an ML phishing email detector, an authorised-only vulnerability scanner and a private password strength analyzer.",
+    details: [
+      "Secure Login System — 33 automated tests",
+      "Phishing Email Detector — 5-model comparison, Streamlit dashboard",
+      "Vulnerability Scanner — non-destructive checks with HTML/JSON/text reports",
+    ],
+    link: "https://github.com/CY3ER-CAT",
+  },
+  {
+    id: "portfolio-v1",
+    kind: "project",
+    title: "CY3ER-CAT portfolio v1",
+    period: "Oct 2026",
+    description: "React Three Fiber cyber-cat scene, GSAP motion system and an AGRI-DETECT case study.",
+    link: "https://github.com/CY3ER-CAT/CY3ER-CAT_PORTFOLIO",
+  },
+  {
+    id: "agri-detect",
+    kind: "milestone",
+    title: "AGRI-DETECT — on-device crop AI",
+    period: "Sep 2026",
+    description: "Offline app for farmers: 8 languages, 30 crops, 317 problems and a neural network that runs inside the browser.",
+    details: ["MobileNetV2 transfer learning — 99.71% validation accuracy", "4.4 MB quantised model, no server needed"],
+    link: "https://github.com/CY3ER-CAT/AGRI-DETECT",
+  },
+  {
+    id: "yuvaa",
+    kind: "project",
+    title: "Yuvaa Engineers websites",
+    period: "Jun – Sep 2026",
+    description: "Designed and shipped a multi-page business website (YUVAA-3) and a typed TanStack Start rebuild (yuvaa-dir-magic).",
+    link: "https://github.com/CY3ER-CAT/YUVAA-3",
   },
   {
     id: "ceh",
     kind: "certification",
     title: "Certified Ethical Hacker (CEH)",
-    org: "EC-Council",
+    org: "LinkedIn Learning course · EC-Council exam",
+    period: "2026",
     status: "in-progress",
-    description: "Currently preparing for the CEH certification.",
+    description: "Completed the CEH coursework; preparing for the EC-Council certification exam.",
   },
   {
-    id: "mca",
+    id: "ir-forensics",
+    kind: "certification",
+    title: "Cyber Incident Response & Digital Forensics",
+    org: "LinkedIn Learning",
+    period: "2026",
+    status: "completed",
+    description: "Coursework in incident response and digital forensics.",
+  },
+  {
+    id: "demo-day",
+    kind: "activity",
+    title: "Project Demo Day 2K26",
+    org: "Rathinam Technical Campus",
+    period: "2026",
+    description: "Presented project work at the campus demo day.",
+  },
+  {
+    id: "be",
     kind: "education",
-    title: "Master of Computer Applications (MCA)",
-    org: "Rathinam Technical Campus · Anna University",
+    title: "B.E. CSE (Cyber Security)",
+    org: "Rathinam Technical Campus, Coimbatore",
+    period: "2025 – present",
     status: "in-progress",
-    description: "Postgraduate studies in computer applications — CGPA 7.8 / 10.",
+    description: "Cyber Security specialisation — current CGPA 7.59.",
   },
   {
-    id: "blog",
-    kind: "project",
-    title: "Secure Django Blog Management System",
-    description:
-      "Blog platform with authentication, full CRUD and responsive pages, built with Python, Django and MySQL using practices aligned with the OWASP Top 10.",
-    link: "https://github.com/Njbalamani/Blog-Management-System",
-  },
-  {
-    id: "ibm-iot",
-    kind: "certification",
-    title: "IBM SkillsBuild — Industrial Workers Health & Safety Monitoring",
-    org: "IBM SkillsBuild",
-    status: "completed",
-    description:
-      "IoT monitoring solution with Arduino and sensors that tracks worker health and safety conditions and raises real-time alerts.",
-  },
-  {
-    id: "core-certs",
-    kind: "certification",
-    title: "Programming certifications",
-    status: "completed",
-    description: "Full Stack Python Development · Java Programming (Basics) · C and C++ Programming.",
-  },
-  {
-    id: "be-cse",
+    id: "hsc",
     kind: "education",
-    title: "B.E. Computer Science and Engineering",
-    org: "P R Engineering College · Anna University",
+    title: "Higher Secondary (HSC)",
+    org: "Sri Ram Matriculation Hr. Sec. School",
+    period: "2024 – 2025",
     status: "completed",
-    description: "Undergraduate engineering degree in computer science — CGPA 7.5 / 10.",
+    description: "Completed higher secondary with 89%.",
+  },
+  {
+    id: "sslc",
+    kind: "education",
+    title: "Secondary School (SSLC)",
+    org: "Sri Ram Matriculation Hr. Sec. School",
+    period: "2022 – 2023",
+    status: "completed",
+    description: "Completed secondary school with 85%.",
+  },
+  {
+    id: "sports",
+    kind: "activity",
+    title: "Gymnastics, chess & spelling",
+    period: "2016 – 2020",
+    description: "Gymnastics at state level (2020), chess at district level (2018) and spell bee at state level (2016).",
   },
 ];

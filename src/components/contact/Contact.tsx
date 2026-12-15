@@ -50,7 +50,9 @@ export function Contact() {
           kind: "error",
           message:
             json.error === "not_configured"
-              ? `The contact form isn't connected yet — please email ${siteConfig.email} directly.`
+              ? siteConfig.email
+                ? `The contact form isn't connected yet — please email ${siteConfig.email} directly.`
+                : "The contact form isn't connected yet — please reach me on LinkedIn or GitHub."
               : json.error === "rate_limited"
                 ? "Too many messages — please try again in a few minutes."
                 : "Transmission failed. Please try again or email me directly.",
@@ -114,7 +116,9 @@ export function Contact() {
                 {status.kind === "loading" ? <LoaderCircle size={16} className="animate-spin" aria-hidden /> : <Send size={16} aria-hidden />}
                 {status.kind === "loading" ? "Transmitting…" : "Send message"}
               </button>
-              <a href={`mailto:${siteConfig.email}`} className="font-mono text-xs text-muted hover:text-cyan">or email {siteConfig.email}</a>
+              {siteConfig.email && (
+                <a href={`mailto:${siteConfig.email}`} className="font-mono text-xs text-muted hover:text-cyan">or email {siteConfig.email}</a>
+              )}
             </div>
             <div id="form-status" role="status" aria-live="polite">
               <AnimatePresence>

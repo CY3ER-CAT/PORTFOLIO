@@ -4,7 +4,7 @@
 
 **Engineering the future through code, AI & cybersecurity.**
 
-The immersive 3D portfolio of **Bala Manikantan N J**: software developer, full-stack developer and cybersecurity enthusiast.
+The immersive 3D portfolio of **Naveenprasanth M** ([CY3ER-CAT](https://github.com/CY3ER-CAT)): cybersecurity student, full-stack web developer and on-device AI builder.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000?logo=nextdotjs)
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react)
@@ -26,7 +26,7 @@ The immersive 3D portfolio of **Bala Manikantan N J**: software developer, full-
 | **01 · Cinematic intro** | Boot loader driven by real readiness signals. Procedural 3D cybernetic cat whose head tracks the cursor, plus blinking eyes, a swaying tail, and shader holo-rings. Also: GPU particles, a synthwave grid shader, an interactive extruded 3D wordmark, a camera that flies in and follows the mouse, scroll-driven dolly, bloom, depth of field, chromatic aberration and grain. |
 | **02 · About** | Holographic ID card with 3D tilt and a hologram-shader mascot projection. Bio, interests, goals and education. "Skill signal" bars computed from project data, not self-rated. |
 | **03 · Skills** | Rotating, draggable 3D technology sphere (Fibonacci layout, category links). Category filter, animated skill cards and a node inspector that lists the real projects using each skill. **No proficiency percentages.** |
-| **04 · Projects** | 13 projects from one data file. 3D coverflow carousel (swipe, keys, buttons) plus grid view, category filters, magnetic tilt cards, an accessible detail modal, and static `/projects/[slug]` pages. Procedural emblems stand in for screenshots. |
+| **04 · Projects** | 12 projects from one data file. 3D coverflow carousel (swipe, keys, buttons) plus grid view, category filters, magnetic tilt cards, an accessible detail modal, and static `/projects/[slug]` pages. Procedural emblems stand in for screenshots. |
 | **05 · Cybersecurity** | Shader-based digital globe with animated arcs, pulse nodes and satellites, plus a streaming terminal. Everything is **clearly labelled SIMULATED**. Includes security pillars, project highlights and a learning path. |
 | **06 · Journey** | Timeline with a GSAP scroll-scrubbed path, pulsing nodes and 3D card entrances. Only documented dates are shown. |
 | **07 · GitHub** | Live GitHub API data (`'use cache'`, hourly) for profile stats, latest repos and language distribution, with an honest fallback to verified links. |
@@ -92,12 +92,13 @@ Copy `.env.example` to `.env.local`. **All variables are optional.**
 | Variable | Purpose |
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata, OG, sitemap and robots. Defaults to the Vercel URL. |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Optional public email shown as a mailto link. Leave empty to hide it. |
 | `GITHUB_TOKEN` | Raises the GitHub API rate limit. Server-only. |
 | `RESEND_API_KEY` | Enables contact-form email delivery. |
 | `CONTACT_TO_EMAIL` | Inbox that receives contact messages. |
 | `CONTACT_FROM_EMAIL` | Verified sender address (defaults to `onboarding@resend.dev`). |
 
-Without `RESEND_API_KEY` and `CONTACT_TO_EMAIL`, the form still validates, but the API returns `503 not_configured` and the UI points visitors to email.
+Without `RESEND_API_KEY` and `CONTACT_TO_EMAIL`, the form still validates, but the API returns `503 not_configured` and the UI points visitors to email (if `NEXT_PUBLIC_CONTACT_EMAIL` is set) or LinkedIn.
 
 ## Deploying to Vercel
 
@@ -116,8 +117,8 @@ Without `RESEND_API_KEY` and `CONTACT_TO_EMAIL`, the form still validates, but t
 ## Content integrity
 
 - Repository links were verified to exist (Dec 2026), and descriptions are paraphrased from each repository's own README.
-- **NEXTRADE AI** and **NexaMind** have no public repository, so they are listed as "Repo not public" with no invented features.
-- No live demos are linked, because none are publicly deployed.
+- Every project links to its public repository under github.com/CY3ER-CAT. Numbers (accuracy, test counts, crops, languages) are taken from each README.
+- Live demo links (YUVAA-3, yuvaa-dir-magic, gift-flower-garden) come from the previous portfolio. Check they still load before deploying.
 - The cybersecurity globe and event log are decorative simulations and are labelled as such.
 - GitHub numbers come only from the live API. Nothing is hard-coded.
 
@@ -130,4 +131,4 @@ Without `RESEND_API_KEY` and `CONTACT_TO_EMAIL`, the form still validates, but t
 
 ## License
 
-[MIT](LICENSE) © Bala Manikantan N J
+[MIT](LICENSE) © Naveenprasanth M

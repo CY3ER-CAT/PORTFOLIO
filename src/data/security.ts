@@ -40,18 +40,18 @@ export const simulatedLogTemplates = [
 export const securityPillars = [
   {
     title: "Offensive mindset",
-    body: "Penetration testing and vulnerability assessment practice with Kali Linux, Nmap, Burp Suite, Metasploit, SQLmap, Gobuster and FFUF.",
+    body: "Ethical hacking practice with Kali Linux, Nmap, Burp Suite, Wireshark, Metasploit and SQLmap — preparing for the CEH exam.",
   },
   {
     title: "Secure engineering",
-    body: "OWASP Top 10-aligned development: CSRF, hashed credentials, owner-scoped access, audit logging and safe file handling across every platform.",
+    body: "bcrypt hashing, TOTP 2FA, CSRF tokens, rate limiting, account lockout and strict CSP — built into the Secure Login System and tested.",
   },
   {
     title: "Detection & response",
-    body: "ML-assisted detection (Random Forest, Isolation Forest) paired with explainable rules, deduplicated alerts and evidence reports.",
+    body: "ML phishing detection with TF-IDF plus 34 handcrafted security features, and incident response & digital forensics coursework.",
   },
   {
     title: "Honest tooling",
-    body: "Synthetic data, consent-gated AI and explicit 'INCONCLUSIVE' states instead of inflated accuracy claims.",
+    body: "Authorised-only scanning, 'Potential' instead of 'vulnerable', approvals before any risky AI action, and data that stays on the device.",
   },
 ];

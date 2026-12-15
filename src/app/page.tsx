@@ -20,8 +20,8 @@ const jsonLd = {
   jobTitle: "Software Developer",
   description: siteConfig.description,
   sameAs: socialLinks.filter((s) => s.id !== "email").map((s) => s.href),
-  alumniOf: profile.education.map((e) => ({ "@type": "CollegeOrUniversity", name: e.school })),
-  knowsAbout: ["Cybersecurity", "Python", "Django", "React", "Machine Learning", "Penetration Testing"],
+  alumniOf: { "@type": "CollegeOrUniversity", name: profile.education[0].school },
+  knowsAbout: ["Cybersecurity", "Ethical Hacking", "Python", "JavaScript", "React", "Three.js", "Machine Learning", "On-device AI"],
 };
 
 export default function Home() {
