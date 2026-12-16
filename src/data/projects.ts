@@ -168,6 +168,8 @@ export const projects: Project[] = [
     category: "AI & ML",
     status: "public",
     repo: `${GH}/nextrade-ai`,
+    image: "/projects/nextrade-ai.webp",
+    imageAlt: "NEXTRADE AI dashboard running locally: paper equity, agent swarm and labelled demo quotes",
     lastCommit: "2026-12-15",
     notes: ["Research tooling, not investment advice. All orders are simulated."],
     accent: "purple",
