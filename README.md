@@ -140,4 +140,4 @@ Without `RESEND_API_KEY`, the form still validates, but the API returns `503 not
 
 ## License
 
-[MIT](LICENSE) © Naveenprasanth M
+[MIT](LICENSE) © Naveenprasanth M ([@CY3ER-CAT](https://github.com/CY3ER-CAT))
