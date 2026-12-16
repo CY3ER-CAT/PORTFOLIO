@@ -11,7 +11,7 @@ export const siteConfig = {
   title: "CY3ER-CAT | Naveenprasanth M: Cybersecurity, AI & 3D Web",
   description:
     "Portfolio of Naveenprasanth M (CY3ER-CAT): cybersecurity student, full-stack web developer and on-device AI builder.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://cy-3-er-cat-portfolio.vercel.app").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-eta-sage-9ss1p89z0d.vercel.app").replace(/\/$/, ""),
   locale: "en_US",
   keywords: [
     "CY3ER-CAT",

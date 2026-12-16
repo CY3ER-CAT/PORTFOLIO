@@ -1,5 +1,6 @@
 import { contactRequestSchema, fieldErrors } from "@/lib/validation";
 import { rateLimit } from "@/lib/rate-limit";
+import { siteConfig } from "@/config/site";
 
 const MAX_BODY = 12_000;
 const MIN_FILL_MS = 3_000;
@@ -41,7 +42,7 @@ export async function POST(req: Request) {
   if (website || Date.now() - startedAt < MIN_FILL_MS) return json({ ok: true });
 
   const key = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO_EMAIL;
+  const to = process.env.CONTACT_TO_EMAIL || siteConfig.email;
   if (!key || !to) return json({ error: "not_configured" }, 503);
 
   try {

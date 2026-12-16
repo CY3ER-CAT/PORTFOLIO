@@ -4,6 +4,8 @@
 
 **Engineering the future through code, AI & cybersecurity.**
 
+**Live site: [https://portfolio-eta-sage-9ss1p89z0d.vercel.app](https://portfolio-eta-sage-9ss1p89z0d.vercel.app)**
+
 The immersive 3D portfolio of **Naveenprasanth M** ([CY3ER-CAT](https://github.com/CY3ER-CAT)): cybersecurity student, full-stack web developer and on-device AI builder.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000?logo=nextdotjs)
@@ -95,10 +97,17 @@ Copy `.env.example` to `.env.local`. **All variables are optional.**
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Optional public email shown as a mailto link. Leave empty to hide it. |
 | `GITHUB_TOKEN` | Raises the GitHub API rate limit. Server-only. |
 | `RESEND_API_KEY` | Enables contact-form email delivery. |
-| `CONTACT_TO_EMAIL` | Inbox that receives contact messages. |
+| `CONTACT_TO_EMAIL` | Inbox that receives contact messages. Defaults to the site email in `src/config/site.ts`. |
 | `CONTACT_FROM_EMAIL` | Verified sender address (defaults to `onboarding@resend.dev`). |
 
-Without `RESEND_API_KEY` and `CONTACT_TO_EMAIL`, the form still validates, but the API returns `503 not_configured` and the UI points visitors to email (if `NEXT_PUBLIC_CONTACT_EMAIL` is set) or LinkedIn.
+Without `RESEND_API_KEY`, the form still validates, but the API returns `503 not_configured` and the UI points visitors to email (if `NEXT_PUBLIC_CONTACT_EMAIL` is set) or LinkedIn.
+
+### Connect the contact form (2 minutes)
+
+1. Sign up at [resend.com](https://resend.com) with the same email the site shows (`naveenprasanthm55@gmail.com`). Without a verified domain, Resend only delivers to the account owner's address.
+2. In Resend, go to **API Keys → Create API key** (permission: *Sending access*) and copy it.
+3. In Vercel, open the project → **Settings → Environment Variables**, add `RESEND_API_KEY` with that key for Production, and save.
+4. **Deployments → ⋯ → Redeploy.** Messages sent from the form now arrive in your inbox, with the visitor's address as *Reply-To*.
 
 ## Deploying to Vercel
 
