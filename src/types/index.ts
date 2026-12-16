@@ -48,6 +48,10 @@ export type Project = {
   status: ProjectStatus;
   /** Verified public repository URL. Leave undefined when not public. */
   repo?: string;
+  /** Real screenshot from the project's own repository (path under /public). */
+  image?: string;
+  /** Short note on where the screenshot comes from. */
+  imageAlt?: string;
   /** Only set when a real deployment exists. */
   demo?: string;
   /** Date of the latest commit on the default branch, when verified (YYYY-MM-DD). */

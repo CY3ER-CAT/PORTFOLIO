@@ -8,6 +8,9 @@ import type { Project, ProjectCategory } from "@/types";
  * paraphrased from that repository's own README. `lastCommit` is the date of the
  * latest commit on the default branch at verification time.
  *
+ * `image` files in public/projects are real screenshots published in each
+ * repository (README/docs/screenshots folders, or the previous portfolio).
+ *
  * `demo` links come from the owner's previous portfolio (CY3ER-CAT_PORTFOLIO)
  * and could not be re-checked from the build environment — confirm they still
  * load before deploying, and remove any that no longer do.
@@ -34,6 +37,8 @@ export const projects: Project[] = [
     category: "AI & ML",
     status: "public",
     repo: `${GH}/AGRI-DETECT`,
+    image: "/projects/agri-detect.webp",
+    imageAlt: "AGRI-DETECT crop selection screen with field photos of 30 crops",
     lastCommit: "2026-10-31",
     featured: true,
     accent: "cyan",
@@ -58,6 +63,8 @@ export const projects: Project[] = [
     category: "AI & ML",
     status: "public",
     repo: `${GH}/cybercat-ai`,
+    image: "/projects/cybercat-ai.webp",
+    imageAlt: "CyberCat AI desktop app: hologram cat assistant answering a system-health question",
     lastCommit: "2026-12-15",
     notes: ["In development — see TASKS.md in the repository for what is tested and what is not."],
     featured: true,
@@ -83,6 +90,8 @@ export const projects: Project[] = [
     category: "Security Tools",
     status: "public",
     repo: `${GH}/secure-login-system`,
+    image: "/projects/secure-login-system.webp",
+    imageAlt: "Secure Login System dashboard showing account details and two-factor status",
     lastCommit: "2026-11-12",
     featured: true,
     accent: "cyan",
@@ -107,6 +116,8 @@ export const projects: Project[] = [
     category: "Security Tools",
     status: "public",
     repo: `${GH}/phishing-email-detector`,
+    image: "/projects/phishing-email-detector.webp",
+    imageAlt: "Bar chart comparing accuracy, precision, recall and F1 of five phishing classifiers",
     lastCommit: "2026-11-11",
     featured: true,
     accent: "magenta",
@@ -131,6 +142,8 @@ export const projects: Project[] = [
     category: "Security Tools",
     status: "public",
     repo: `${GH}/vulnerability-scanner`,
+    image: "/projects/vulnerability-scanner.webp",
+    imageAlt: "Vulnerability Scanner results: overall risk, findings by severity and open ports",
     lastCommit: "2026-10-31",
     featured: true,
     accent: "red",
@@ -179,6 +192,8 @@ export const projects: Project[] = [
     category: "Security Tools",
     status: "public",
     repo: `${GH}/password-strength-analyzer`,
+    image: "/projects/password-strength-analyzer.webp",
+    imageAlt: "Password Strength Analyzer home screen with analyzer and secure generator",
     lastCommit: "2026-10-31",
     accent: "cyan",
     motif: "puzzle",
@@ -201,6 +216,8 @@ export const projects: Project[] = [
     category: "Security Tools",
     status: "public",
     repo: `${GH}/AXIOM-CHAIN`,
+    image: "/projects/axiom-chain.webp",
+    imageAlt: "AXIOM-CHAIN terminal menu showing Tor chain status and leak check",
     lastCommit: "2026-10-31",
     notes: ["Educational use only."],
     accent: "magenta",
@@ -224,6 +241,8 @@ export const projects: Project[] = [
     status: "public",
     repo: `${GH}/YUVAA-3`,
     demo: "https://yuvaa-3.vercel.app",
+    image: "/projects/yuvaa-3.webp",
+    imageAlt: "YUVAA-3 home page for Yuvaa Engineers",
     lastCommit: "2026-10-31",
     accent: "cyan",
     motif: "grid",
@@ -246,6 +265,8 @@ export const projects: Project[] = [
     status: "public",
     repo: `${GH}/yuvaa-dir-magic`,
     demo: "https://yuvaa-dir-magic.vercel.app",
+    image: "/projects/yuvaa-dir-magic.webp",
+    imageAlt: "yuvaa-dir-magic hero section for Yuvaa Engineers",
     lastCommit: "2026-10-31",
     accent: "purple",
     motif: "code",
@@ -267,6 +288,8 @@ export const projects: Project[] = [
     category: "Creative",
     status: "public",
     repo: `${GH}/CY3ER-CAT_PORTFOLIO`,
+    image: "/projects/cy3er-cat-portfolio-v1.webp",
+    imageAlt: "First CY3ER-CAT portfolio hero with the ember-lit 3D cyber-cat",
     lastCommit: "2026-10-31",
     accent: "magenta",
     motif: "wave",
@@ -289,6 +312,8 @@ export const projects: Project[] = [
     status: "public",
     repo: `${GH}/gift-flower-garden`,
     demo: "https://gift-flower-garden.vercel.app",
+    image: "/projects/gift-flower-garden.webp",
+    imageAlt: "gift-flower-garden secret-lock entry screen",
     lastCommit: "2026-10-31",
     accent: "red",
     motif: "timeline",

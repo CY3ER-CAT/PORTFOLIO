@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import * as THREE from "three";
-import { CyberCat } from "../models/CyberCat";
+import { HoloCat } from "../models/HoloCat";
 import { HoloRings } from "../components/HoloRings";
 import { Particles } from "../components/Particles";
 import { bindPointer } from "../components/pointer";
@@ -13,15 +13,14 @@ import type { Tier } from "@/lib/experience-store";
 function Projector({ reducedMotion }: { reducedMotion: boolean }) {
   const beam = useRef<THREE.Mesh>(null);
   const spin = useRef<THREE.Group>(null);
-  useFrame((s, dt) => {
+  useFrame((s) => {
     if (reducedMotion) return;
-    if (spin.current) spin.current.rotation.y += dt * 0.35;
     if (beam.current) (beam.current.material as THREE.MeshBasicMaterial).opacity = 0.1 + Math.sin(s.clock.elapsedTime * 3) * 0.03;
   });
   return (
     <>
-      <group ref={spin}>
-        <CyberCat variant="hologram" animate={!reducedMotion} />
+      <group ref={spin} position-y={1.05} scale={0.62}>
+        <HoloCat animate={!reducedMotion} color="#3fb8ff" detail={48} dot={0.45} power={1.3} />
       </group>
       <mesh ref={beam} position-y={0.95}>
         <cylinderGeometry args={[0.55, 1.15, 1.9, 48, 1, true]} />

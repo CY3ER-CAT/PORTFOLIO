@@ -3,7 +3,7 @@
 import { Suspense, useEffect, useRef } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
-import { CyberCat } from "../models/CyberCat";
+import { HoloCat } from "../models/HoloCat";
 import { HoloRings } from "../components/HoloRings";
 import { Particles } from "../components/Particles";
 import { GridFloor } from "../components/GridFloor";
@@ -57,7 +57,7 @@ function Stage({ tier, reducedMotion, introDone }: Omit<Props, "visible">) {
   });
 
   const catX = wide ? 2.1 : 0;
-  const catY = wide ? 0 : 1.55;
+  const catY = wide ? 0 : 1.75;
   const catScale = wide ? 1.25 : 0.8;
 
   return (
@@ -70,8 +70,8 @@ function Stage({ tier, reducedMotion, introDone }: Omit<Props, "visible">) {
       <pointLight position={[catX, 0.6, 2.5]} intensity={8} color="#ff2bd6" distance={6} />
 
       <group ref={group} position={[catX, catY, 0]}>
-        <group scale={catScale} rotation-y={wide ? -0.35 : 0}>
-          <CyberCat animate={!reducedMotion} />
+        <group position-y={1.25 * catScale} scale={catScale * (wide ? 0.7 : 0.55)} rotation-y={wide ? -0.25 : 0}>
+          <HoloCat animate={!reducedMotion} detail={tier === "high" ? 56 : 32} dot={0.75} power={1.4} />
         </group>
         <group position-y={1.1} scale={catScale}>
           <HoloRings simple={tier === "low"} />

@@ -4,7 +4,7 @@ import { motion, useMotionTemplate, useMotionValue, useSpring } from "framer-mot
 import { ArrowUpRight } from "lucide-react";
 import type { Project } from "@/types";
 import { GithubIcon } from "@/components/ui/BrandIcons";
-import { ProjectEmblem } from "./ProjectEmblem";
+import { ProjectVisual } from "./ProjectVisual";
 import { StatusBadge } from "./ProjectDetail";
 import { accentHex, cn } from "@/utils";
 
@@ -49,8 +49,8 @@ export function ProjectCard({ project, onOpen, interactive = true, className, ta
     >
       <motion.div aria-hidden className="pointer-events-none absolute inset-0 z-10" style={{ background: glare }} />
       <div className="relative aspect-[5/3] overflow-hidden border-b border-line/60 bg-void">
-        <div className="h-full w-full transition-transform duration-700 group-hover:scale-110">
-          <ProjectEmblem project={project} />
+        <div className="relative h-full w-full transition-transform duration-700 group-hover:scale-110">
+          <ProjectVisual project={project} />
         </div>
         <div className="absolute left-3 top-3 flex gap-2">
           <StatusBadge project={project} />

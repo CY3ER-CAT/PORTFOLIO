@@ -1,7 +1,7 @@
 import { ExternalLink, GitCommitHorizontal, Info, Lock, Tag } from "lucide-react";
 import type { Project } from "@/types";
 import { GithubIcon } from "@/components/ui/BrandIcons";
-import { ProjectEmblem } from "./ProjectEmblem";
+import { ProjectVisual } from "./ProjectVisual";
 import { accentHex, formatDate } from "@/utils";
 
 export function StatusBadge({ project }: { project: Project }) {
@@ -23,7 +23,7 @@ export function ProjectDetail({ project, headingLevel = 2 }: { project: Project;
   return (
     <article className="flex flex-col gap-8">
       <div className="relative aspect-[5/3] overflow-hidden rounded-lg border border-line bg-void sm:aspect-[2/1]">
-        <ProjectEmblem project={project} />
+        <ProjectVisual project={project} sizes="(min-width: 768px) 768px, 100vw" />
         <div className="scanlines pointer-events-none absolute inset-0" />
       </div>
 

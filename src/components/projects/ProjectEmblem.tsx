@@ -2,8 +2,8 @@ import type { Project } from "@/types";
 import { accentHex, cn } from "@/utils";
 
 /**
- * Procedural, animated emblem for each project — original artwork that stands
- * in for screenshots (none are published, and fake ones are never used).
+ * Procedural emblem — fallback artwork for projects whose repository has no
+ * screenshot (fake screenshots are never used).
  */
 export function ProjectEmblem({ project, className }: { project: Project; className?: string }) {
   const c = accentHex[project.accent];
